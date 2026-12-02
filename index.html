@@ -1,215 +1,170 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Hannah Kashifa A | Web Developer Portfolio</title>
-
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
-
-  <!-- Font Awesome CDN -->
-  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
-
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html, body {
-      height: 100%;
-    }
-
-    body {
-      display: flex;
-      flex-direction: column;
-      font-family: 'Poppins', sans-serif;
-      background: url('bg.jpg') no-repeat center center/cover;
-      color: white;
-      min-height: 100vh;
-      position: relative;
-    }
-
-    body::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: rgba(78, 63, 78, 0.986);
-      z-index: 0;
-    }
-
-    header {
-      position: fixed;
-      top: 0;
-      width: 100%;
-      background: rgb(61, 2, 63);
-      padding: 15px 30px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      z-index: 10;
-    }
-
-    .logo {
-      font-size: 1.5rem;
-      font-weight: 700;
-      color: #d3a4ba;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 20px;
-      font-weight: 500;
-      transition: color 0.3s;
-    }
-
-    nav a:hover {
-      color: #00e6e6;
-    }
-
-    .container {
-      z-index: 1;
-      position: relative;
-      text-align: center;
-      padding-top: 130px;
-      padding-bottom: 60px;
-      margin-top: 4rem;
-      flex: 1; /* Push footer down if content is short */
-    }
-
-    .profile-image {
-      width: 160px;
-      height: 160px;
-      border-radius: 50%;
-      overflow: hidden;
-      margin: 0 auto 20px;
-      border: 4px solid white;
-    }
-
-    .profile-image img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .title {
-      font-size: 2.8rem;
-      font-weight: 700;
-    }
-
-    .subtitle {
-      font-size: 1.2rem;
-      color: #ccc;
-      margin: 10px 0 30px;
-    }
-
-    .social-icons {
-      display: flex;
-      justify-content: center;
-      gap: 20px;
-    }
-
-    .social-icons a {
-      color: white;
-      font-size: 22px;
-      transition: transform 0.3s ease, color 0.3s ease;
-    }
-
-    .social-icons a:hover {
-      color: #00e6e6;
-      transform: scale(1.2);
-    }
-
-    footer {
-      background-color: #83579c;
-      color: white;
-      text-align: center;
-      padding: 2rem 1rem;
-      margin-top: auto; /* Pushes the footer to the bottom if page is short */
-      position: relative;
-      z-index: 1;
-    }
-
-    footer a {
-      color: #ffffff;
-      margin: 0 1rem;
-      text-decoration: underline;
-    }
-
-    @media (max-width: 768px) {
-      header {
-        flex-direction: column;
-        padding: 10px;
-      }
-
-      nav {
-        margin-top: 10px;
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-      }
-
-      nav a {
-        margin: 10px;
-      }
-
-      .title {
-        font-size: 2rem;
-      }
-
-      .subtitle {
-        font-size: 1rem;
-      }
-    }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Hannah Kashifa A, .NET Backend Developer.">
+  <title>Hannah Kashifa A | .NET Backend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <div class="logo">Hannah's Portfolio</div>
-    <nav>
-      <a href="#home">HOME</a>
-      <a href="about.html">ABOUT</a>
-      <a href="educatin.html">EDUCATION</a>
-      <a href="project.html">PROJECT</a>
-      <a href="experience.html">EXPERIENCE</a>
-      <a href="contact.html">CONTACT</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Hannah Kashifa home">HK<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+        <a href="#projects">Work</a><a href="#education">Education</a><a class="nav-contact" href="#contact">Contact</a>
+      </div>
     </nav>
   </header>
 
-  <div class="container">
-    <div class="profile-image">
-      <img src="hannah.jpeg" alt="Hannah" />
-    </div>
-    <h1 class="title">Hi, I'm Hannah Kashifa A</h1>
-    <p class="subtitle">Web Developer | Tech Enthusiast | Creative Coder</p>
-    <div class="social-icons">
-      <a href="https://www.instagram.com/hannah_hanfiya" target="_blank" title="Instagram">
-        Instagram <i class="fab fa-instagram"></i>
-      </a>
-      <a href="https://www.linkedin.com/in/hannah-kashifa-5a4bb82a0" target="_blank" title="LinkedIn">
-        LinkedIn <i class="fab fa-linkedin"></i>
-      </a>
-      <a href="mailto:your.email@example.com" title="Email">
-        <i class="fas fa-envelope"></i> Mail
-      </a>
-    </div>
-  </div>
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> .NET BACKEND DEVELOPER</p>
+          <h1>Building reliable<br><span>backend solutions.</span></h1>
+          <p class="hero-intro">I'm Hannah Kashifa A, a backend developer focused on building API-driven applications, implementing business logic, and working with data-driven systems using C# and .NET.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+            <a class="button button-secondary" href="#contact">Get in touch</a>
+          </div>
+          <div class="hero-meta">
+            <div><strong>May 2026</strong><span>Current role since</span></div>
+            <div><strong>C# · .NET · SQL</strong><span>Core technologies</span></div>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="Professional profile summary">
+          <div class="panel-top"><span>PROFILE / 01</span><span class="panel-mark">✳</span></div>
+          <div class="monogram">HK<span>.</span></div>
+          <p class="panel-name">Hannah Kashifa A</p>
+          <p class="panel-role">.NET Backend Developer</p>
+          <div class="panel-rule"></div>
+          <div class="panel-detail"><span>FOCUS</span><strong>Backend & API Development</strong></div>
+          <div class="panel-detail"><span>LOCATION</span><strong>Ambur, Tamil Nadu, India</strong></div>
+          <div class="panel-detail"><span>EDUCATION</span><strong>Master of Computer Applications</strong></div>
+          <div class="panel-bottom">THINK · BUILD · IMPROVE</div>
+        </aside>
+      </div>
+      <div class="container scroll-note"><span></span> SCROLL TO EXPLORE</div>
+    </section>
 
-  <footer>
-    <p style="margin: 0.5rem 0;">&copy; 2025 Hannah Kashifa | All Rights Reserved</p>
-    <div style="margin: 1rem 0;">
-      <a href="portfolio.html">Go to Home Page</a>
-      <a href="#" onclick="scrollToTop()">Go to Top</a>
-    </div>
-  </footer>
+    <section class="section section-light" id="about">
+      <div class="container two-col">
+        <div><p class="eyebrow dark-eyebrow">01 / ABOUT</p><h2>Curious by nature.<br><span>Developer by choice.</span></h2></div>
+        <div class="about-copy">
+          <p>I am an MCA graduate and .NET Backend Developer with a foundation in programming, database concepts, and web technologies. My current work involves developing and maintaining backend APIs, implementing application workflows, and working with SQL-based data access.</p>
+          <p>Before moving into software development, I worked as an Assistant Professor, where I taught programming and web technologies. That experience strengthened my ability to communicate technical concepts, approach problems methodically, and keep learning.</p>
+          <p class="small-note">I value clean, maintainable code, practical problem-solving, and continuous improvement.</p>
+        </div>
+      </div>
+    </section>
 
-  <script>
-    function scrollToTop() {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-  </script>
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">02 / TECHNICAL SKILLS</p><h2>Tools I work with.</h2></div><p class="section-description">A growing toolkit for building dependable backend applications.</p></div>
+        <div class="skill-grid">
+          <article class="skill-card"><span class="skill-number">01</span><h3>Backend Development</h3><p>C# · .NET · ASP.NET Core · Web API · REST APIs</p></article>
+          <article class="skill-card"><span class="skill-number">02</span><h3>Data & Persistence</h3><p>SQL · Dapper · Entity Framework Core · PostgreSQL</p></article>
+          <article class="skill-card"><span class="skill-number">03</span><h3>Architecture & Patterns</h3><p>MediatR · CQRS concepts · Repository pattern · Business logic</p></article>
+          <article class="skill-card"><span class="skill-number">04</span><h3>Additional Technologies</h3><p>Python · C · C++ · HTML · CSS · JavaScript</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="experience">
+      <div class="container">
+        <p class="eyebrow dark-eyebrow">03 / EXPERIENCE</p><h2>My professional journey.</h2>
+        <div class="timeline">
+          <article class="timeline-item current">
+            <div class="timeline-date">MAY 2026 — PRESENT</div>
+            <div class="timeline-content"><span class="tag">CURRENT ROLE</span><h3>.NET Backend Developer</h3>
+              <ul>
+                <li>Develop and maintain backend APIs using C# and .NET.</li>
+                <li>Work with SQL databases and data-access technologies including Dapper and Entity Framework Core.</li>
+                <li>Implement application workflows, business logic, and API integrations.</li>
+                <li>Work with backend application patterns and tools including MediatR.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">JULY 2024 — FEBRUARY 2026</div>
+            <div class="timeline-content"><h3>Assistant Professor</h3><p class="company">Islamiah Women’s Arts and Science College</p>
+              <ul>
+                <li>Conducted lectures and practical lab sessions for BCA students.</li>
+                <li>Taught Python, C, C++, Web Designing, and Web Technologies.</li>
+                <li>Prepared course materials, assignments, and assessments.</li>
+                <li>Guided students in practical programming and academic projects.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">04 / SELECTED WORK</p><h2>Backend work & projects.</h2></div><p class="section-description">Examples of the application areas and development concepts I have worked with.</p></div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-top"><span>01 / BUSINESS WORKFLOW</span><span class="project-symbol">↗</span></div>
+            <h3>Order & Price Management</h3>
+            <p>Backend workflow development involving order status transitions, role-based access, and stock validation.</p>
+            <div class="project-tags"><span>C#</span><span>.NET API</span><span>SQL</span><span>JWT</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span>02 / FINANCE SYSTEM</span><span class="project-symbol">↗</span></div>
+            <h3>Tenant & Contract APIs</h3>
+            <p>CRUD API implementation for tenant and contract data, using a .NET backend with data-access and request-handling patterns.</p>
+            <div class="project-tags"><span>.NET 8</span><span>Dapper</span><span>MediatR</span><span>SQL</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span>03 / ESTIMATION WORKFLOW</span><span class="project-symbol">↗</span></div>
+            <h3>Estimation & Procurement</h3>
+            <p>Backend enhancements for estimation-related workflows, dashboard data, procurement status, and material variation handling.</p>
+            <div class="project-tags"><span>ASP.NET Core</span><span>API</span><span>SQL</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span>04 / ACADEMIC PROJECT</span><span class="project-symbol">↗</span></div>
+            <h3>Biodegradable Waste Detection</h3>
+            <p>An academic project exploring image classification to identify biodegradable and non-biodegradable waste.</p>
+            <div class="project-tags"><span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </article>
+        </div>
+        <p class="disclaimer">Professional work examples are described at a high level and omit confidential business information.</p>
+      </div>
+    </section>
+
+    <section class="section section-light" id="education">
+      <div class="container education-layout">
+        <div><p class="eyebrow dark-eyebrow">05 / EDUCATION</p><h2>Learning is<br><span>part of the process.</span></h2></div>
+        <div class="education-list">
+          <article><span>2022 — 2024</span><div><h3>Master of Computer Applications (MCA)</h3><p>Marudhar Kesari Jain College for Women · 85%</p></div></article>
+          <article><span>2019 — 2022</span><div><h3>Bachelor of Science in Mathematics</h3><p>Islamiah Women’s Arts and Science College · 88%</p></div></article>
+          <article><span>2018 — 2019</span><div><h3>Higher Secondary Education (HSE)</h3><p>Hasnathe-E-Jariya Girls Higher Secondary School</p></div></article>
+          <article><span>2016 — 2017</span><div><h3>SSLC</h3><p>Hasnathe-E-Jariya Girls Higher Secondary School</p></div></article>
+        </div>
+      </div>
+      <div class="container certs"><p class="eyebrow dark-eyebrow">CERTIFICATIONS</p><p>Web Development Internship — Internshala <span>·</span> OOP in Python — Great Learning <span>·</span> HDCA <span>·</span> Soft Skills — NPTEL</p></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div><p class="eyebrow">06 / CONTACT</p><h2>Have a project<br>or opportunity in mind?</h2><p class="contact-intro">I’m open to connecting about backend development, software opportunities, and meaningful technical collaborations.</p></div>
+        <div class="contact-card">
+          <span class="contact-label">EMAIL</span><a href="mailto:hannahkashifaa@gmail.com">hannahkashifaa@gmail.com ↗</a>
+          <span class="contact-label">PHONE</span><a href="tel:+919489000604">+91 9489000604</a>
+          <span class="contact-label">LOCATION</span><p>Ambur, Tamil Nadu, India</p>
+          <div class="contact-actions"><a class="button button-primary" href="mailto:hannahkashifaa@gmail.com">Send an email <span>↗</span></a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><a class="brand" href="#home">HK<span>.</span></a><p>Designed & built by Hannah Kashifa A</p><p>© <span id="year"></span> All rights reserved.</p></div></footer>
+  <script src="script.js"></script>
 </body>
 </html>
